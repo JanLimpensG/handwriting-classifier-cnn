@@ -1,0 +1,10 @@
+^C:\USERS\JAN LIMPENS\DOCUMENTS\ESCUELA\9NO SEMESTRE\TESINA\FLUTTERAPP\DISSERTATION_PROTOTYPE\BUILD\WINDOWS\CMAKEFILES\F6C7DED709E15CB629BA4A26B096D407\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

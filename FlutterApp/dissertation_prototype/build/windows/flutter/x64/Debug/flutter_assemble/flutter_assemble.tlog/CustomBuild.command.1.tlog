@@ -1,0 +1,28 @@
+^C:\USERS\JAN LIMPENS\DOCUMENTS\ESCUELA\9NO SEMESTRE\TESINA\FLUTTERAPP\DISSERTATION_PROTOTYPE\BUILD\WINDOWS\CMAKEFILES\D12D684F6BAC0046898C98649CF28B09\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=C:\flutter "PROJECT_DIR=C:\Users\Jan Limpens\Documents\Escuela\9no semestre\Tesina\FlutterApp\dissertation_prototype" FLUTTER_ROOT=C:\flutter "FLUTTER_EPHEMERAL_DIR=C:\Users\Jan Limpens\Documents\Escuela\9no semestre\Tesina\FlutterApp\dissertation_prototype\windows\flutter\ephemeral" "PROJECT_DIR=C:\Users\Jan Limpens\Documents\Escuela\9no semestre\Tesina\FlutterApp\dissertation_prototype" "FLUTTER_TARGET=C:\Users\Jan Limpens\Documents\Escuela\9no semestre\Tesina\FlutterApp\dissertation_prototype\lib\main.dart" DART_DEFINES=RkxVVFRFUl9XRUJfQVVUT19ERVRFQ1Q9dHJ1ZQ== DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false "PACKAGE_CONFIG=C:\Users\Jan Limpens\Documents\Escuela\9no semestre\Tesina\FlutterApp\dissertation_prototype\.dart_tool\package_config.json" C:/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\JAN LIMPENS\DOCUMENTS\ESCUELA\9NO SEMESTRE\TESINA\FLUTTERAPP\DISSERTATION_PROTOTYPE\BUILD\WINDOWS\CMAKEFILES\BD852C0056F2BB6C8A4B9212610628DF\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\JAN LIMPENS\DOCUMENTS\ESCUELA\9NO SEMESTRE\TESINA\FLUTTERAPP\DISSERTATION_PROTOTYPE\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/Jan Limpens/Documents/Escuela/9no semestre/Tesina/FlutterApp/dissertation_prototype/windows" "-BC:/Users/Jan Limpens/Documents/Escuela/9no semestre/Tesina/FlutterApp/dissertation_prototype/build/windows" --check-stamp-file "C:/Users/Jan Limpens/Documents/Escuela/9no semestre/Tesina/FlutterApp/dissertation_prototype/build/windows/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^C:\USERS\JAN LIMPENS\DOCUMENTS\ESCUELA\9NO SEMESTRE\TESINA\FLUTTERAPP\DISSERTATION_PROTOTYPE\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/Jan Limpens/Documents/Escuela/9no semestre/Tesina/FlutterApp/dissertation_prototype/windows" "-BC:/Users/Jan Limpens/Documents/Escuela/9no semestre/Tesina/FlutterApp/dissertation_prototype/build/windows" --check-stamp-file "C:/Users/Jan Limpens/Documents/Escuela/9no semestre/Tesina/FlutterApp/dissertation_prototype/build/windows/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

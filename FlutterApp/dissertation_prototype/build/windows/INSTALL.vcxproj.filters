@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Jan Limpens\Documents\Escuela\9no semestre\Tesina\FlutterApp\dissertation_prototype\build\windows\CMakeFiles\f6c7ded709e15cb629ba4a26b096d407\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{69DEEF95-66DA-35D6-8441-C5D89B1589B2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
